@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"services\/pokemon\/pokemon[1:12]","start":1776780891857,"end":1776780892382,"title":"services\/pokemon\/pokemon[1:12] 11:14:51.857-11:14:52.382 get an pikachu"},{"id":2,"group":1,"content":"services\/pokemon\/pokemon[2.1:30]","start":1776780892390,"end":1776780892465,"title":"services\/pokemon\/pokemon[2.1:30] 11:14:52.390-11:14:52.465 Validation Initial Pokemon"},{"id":3,"group":1,"content":"services\/pokemon\/pokemon[2.2:31]","start":1776780892473,"end":1776780892530,"title":"services\/pokemon\/pokemon[2.2:31] 11:14:52.473-11:14:52.530 Validation Initial Pokemon"},{"id":4,"group":1,"content":"services\/pokemon\/pokemon[2.3:32]","start":1776780892536,"end":1776780892602,"title":"services\/pokemon\/pokemon[2.3:32] 11:14:52.536-11:14:52.602 Validation Initial Pokemon"},{"id":5,"group":1,"content":"services\/pokemon\/pokemon[2.4:33]","start":1776780892609,"end":1776780892658,"title":"services\/pokemon\/pokemon[2.4:33] 11:14:52.609-11:14:52.658 Validation Initial Pokemon"},{"id":6,"group":1,"content":"services\/pokemon\/pokemon[2.5:34]","start":1776780892664,"end":1776780892714,"title":"services\/pokemon\/pokemon[2.5:34] 11:14:52.664-11:14:52.714 Validation Initial Pokemon"},{"id":7,"group":1,"content":"services\/pokemon\/pokemon[3.1:46]","start":1776780892720,"end":1776780892769,"title":"services\/pokemon\/pokemon[3.1:46] 11:14:52.720-11:14:52.769 Validation with an error"},{"id":8,"group":1,"content":"services\/pokemon\/pokemon[3.2:47]","start":1776780892774,"end":1776780892819,"title":"services\/pokemon\/pokemon[3.2:47] 11:14:52.774-11:14:52.819 Validation with an error"},{"id":9,"group":1,"content":"services\/pokemon\/pokemon[4.1:68]","start":1776780892824,"end":1776780892881,"title":"services\/pokemon\/pokemon[4.1:68] 11:14:52.824-11:14:52.881 Validate all pokemon fields"},{"id":10,"group":1,"content":"services\/pokemon\/pokemon[4.2:69]","start":1776780892886,"end":1776780892946,"title":"services\/pokemon\/pokemon[4.2:69] 11:14:52.886-11:14:52.946 Validate all pokemon fields"},{"id":11,"group":1,"content":"services\/pokemon\/pokemon[4.3:70]","start":1776780892951,"end":1776780892996,"title":"services\/pokemon\/pokemon[4.3:70] 11:14:52.951-11:14:52.996 Validate all pokemon fields"},{"id":12,"group":1,"content":"services\/pokemon\/pokemon[4.4:71]","start":1776780893001,"end":1776780893047,"title":"services\/pokemon\/pokemon[4.4:71] 11:14:53.001-11:14:53.047 Validate all pokemon fields"},{"id":13,"group":1,"content":"services\/pokemon\/pokemon[4.5:72]","start":1776780893052,"end":1776780893096,"title":"services\/pokemon\/pokemon[4.5:72] 11:14:53.052-11:14:53.096 Validate all pokemon fields"},{"id":14,"group":1,"content":"services\/severest\/severest[1:10]","start":1776780893494,"end":1776780896167,"title":"services\/severest\/severest[1:10] 11:14:53.494-11:14:56.167 Get all users","className":"failed"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

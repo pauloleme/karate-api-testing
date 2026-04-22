@@ -1,0 +1,5 @@
+# Pokemon API Headers Configuration
+headers:
+  Content-Type: application/json
+  Accept: application/json
+  User-Agent: PokemonClient/1.0

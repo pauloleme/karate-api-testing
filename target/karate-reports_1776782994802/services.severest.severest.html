@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.capture("report_feature",{distinct_id:"2884650f-b279-4bec-ac8d-d81ffaa6b93d",karate_version:"1.5.0",karate_meta:null});
+  }
+});
+</script>
+
+    <title>services.severest.severest</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">1</div>
+      <div id="nav-fail" class="bg-danger">1</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2026-04-21 11:49:33 AM</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1:10]"><span>[1:10]</span> <span>Get all users</span></a>
+          </div>
+          <div class="nav-item failed">
+            <a href="#[2:16]"><span>[2:16]</span> <span>Create a new user</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">services/severest/severest.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">: SeveRest API Testing</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1:10]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1:10]</span>
+                <span class="scenario-name">Get all users</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>613</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1:10]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def urlConfig = read(&#39;classpath:services/support/config/basicURL.yaml&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">11:49:32.295 karate.env system property mas: qa 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def realUrl = urlConfig.severest.url</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url realUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1:10]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def severestData = read(&#39;classpath:services/severest/data/severestData.js&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.11">
+      <div class="step-ref passed">11</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/usuarios&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.12">
+      <div class="step-ref passed">12</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method get</span>
+      </div>
+    </div>
+    <div class="time-cell passed">608</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.12">11:49:32.302 request:
+1 &gt; GET https://serverest.dev/usuarios
+1 &gt; cache-control: no-cache
+1 &gt; Host: serverest.dev
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+11:49:32.908 response time in milliseconds: 605
+1 &lt; 200
+1 &lt; access-control-allow-origin: *
+1 &lt; x-dns-prefetch-control: off
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; strict-transport-security: max-age=15552000; includeSubDomains
+1 &lt; x-download-options: noopen
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-xss-protection: 1; mode=block
+1 &lt; content-type: application/json; charset=utf-8
+1 &lt; x-cloud-trace-context: 6f36c19a3f9b399c556ea1ce6f58eb6a;o=1
+1 &lt; date: Tue, 21 Apr 2026 14:49:34 GMT
+1 &lt; server: Google Frontend
+1 &lt; Content-Length: 18260
+{
+    &quot;quantidade&quot;: 83,
+    &quot;usuarios&quot;: [
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776779155361@qa.com&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;0XWTqpUC8BIXdWiz&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Fulano da Silva&quot;,
+            &quot;email&quot;: &quot;fulano@qa.com&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;0uxuPY0cbmQhpEz1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Teste&quot;,
+            &quot;email&quot;: &quot;teste_1776776138671@qa.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;35lk9xn9Lm8aDQcS&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776175896@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;3yM74DSvMhxHNxxj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Julio Macejkovic DVM&quot;,
+            &quot;email&quot;: &quot;juliomacejkovicdvm@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;41gGRhAZXXDWpCaA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hope Effertz&quot;,
+            &quot;email&quot;: &quot;hopeeffertz@playwright-lab.com&quot;,
+            &quot;password&quot;: &quot;pdrqCklLGY18&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;5eCZ9lG7vtPJEieD&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Amos_Wyman&quot;,
+            &quot;email&quot;: &quot;Rickie37@gmail.com&quot;,
+            &quot;password&quot;: &quot;480044659&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7U8UkZXk5ch7856u&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776779133621@qa.com&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;7gpqMlQI1JhcLUHB&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Roberta Crist&quot;,
+            &quot;email&quot;: &quot;rolandwolff@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;9HigMccfYeGX9AMu&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Orie91&quot;,
+            &quot;email&quot;: &quot;Leif79@gmail.com&quot;,
+            &quot;password&quot;: &quot;862250894&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;9RzQ3fTUQ0pyUgrS&quot;
+        },
+        {
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;email&quot;: &quot;qa_c9f1910c-a72a-40b7-8ec7-46ca71569a56@mail.com&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;nome&quot;: &quot;Usuario API Teste&quot;,
+            &quot;_id&quot;: &quot;9vf5yb4xKRev0fQY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776180188@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;AEmWvuoevMynvKMW&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776148267@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;AgGNBHCMPOsTgx8W&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776122935@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Biox7iaZHP9jjxO1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hortense.Blanda79&quot;,
+            &quot;email&quot;: &quot;Maximo.Breitenberg@gmail.com&quot;,
+            &quot;password&quot;: &quot;353121089&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;D95RGmA541mJtUH0&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Lauren&quot;,
+            &quot;email&quot;: &quot;kristen.hintz@yahoo.com&quot;,
+            &quot;password&quot;: &quot;gvjd2e2lk&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;DOcNgIgt8r4VFsgu&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Agnes Halvorson Jr.&quot;,
+            &quot;email&quot;: &quot;agneshalvorsonjr.78@serverest.dev&quot;,
+            &quot;password&quot;: &quot;MWHpy5cehbxe&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;DmaUJYkEf1tyvssw&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;nomee&quot;,
+            &quot;email&quot;: &quot;email@gmail.com&quot;,
+            &quot;password&quot;: &quot;password&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;EbbwzvygHVlGWymg&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776154463@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Fn9Ehe0oUpeECUWs&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776141114@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;HQWWvSvQBZIX0iG1&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Magdalena.Turner44&quot;,
+            &quot;email&quot;: &quot;Friedrich52@gmail.com&quot;,
+            &quot;password&quot;: &quot;267490754&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;JeDd7jFX1GGZkERT&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Mitchell Streich&quot;,
+            &quot;email&quot;: &quot;mitchellstreich_Smitham63@serverest.dev&quot;,
+            &quot;password&quot;: &quot;nUxml3mX6MhH&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Jz4UHJCesxWaWwcN&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Kaylin.Kshlerin&quot;,
+            &quot;email&quot;: &quot;Mitchel.Simonis@hotmail.com&quot;,
+            &quot;password&quot;: &quot;334880819&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;KWfsMuVOnriOEETY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776185968@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Kr5FpqIl5nz8UA9D&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Astrid.Grimes44&quot;,
+            &quot;email&quot;: &quot;Antwan94@gmail.com&quot;,
+            &quot;password&quot;: &quot;137232515&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;N6XbqWB1GqIpwULx&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Jean&quot;,
+            &quot;email&quot;: &quot;jeanzitogameplays@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;NlSiD2Z027A2Fq0t&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776172415@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;O7ESJPQkmAPl2vQm&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Mylene_Will69&quot;,
+            &quot;email&quot;: &quot;Justyn_Kemmer10@yahoo.com&quot;,
+            &quot;password&quot;: &quot;498780310&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;O8Vs7LoQSrvsYhhY&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Alysha.Dickens53&quot;,
+            &quot;email&quot;: &quot;Marcella.Mertz53@yahoo.com&quot;,
+            &quot;password&quot;: &quot;829285588&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;OF5CtkrzjHqIBOVC&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Melvina_Witting&quot;,
+            &quot;email&quot;: &quot;Verner.Brekke@hotmail.com&quot;,
+            &quot;password&quot;: &quot;943141494&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;OXwr8aiTbWWJGhRl&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Dustin Dare&quot;,
+            &quot;email&quot;: &quot;dustindare@playwright-lab.com&quot;,
+            &quot;password&quot;: &quot;Kt_U1U3teKvx&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;PSDBpNgKTvfeFALS&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776150229@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;PZBaPCIoSu0DBRXj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Lexie.Rogahn93&quot;,
+            &quot;email&quot;: &quot;Triston_Rogahn32@gmail.com&quot;,
+            &quot;password&quot;: &quot;376149991&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;QTNZv5EIHHn0RGG2&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776200715@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;QZ05cDKM6VUUDPRq&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776157793@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;QtkFPtdZL2fmn5t5&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776127052@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SMaIOoHqrM21h5gT&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Angel Harvey PhD&quot;,
+            &quot;email&quot;: &quot;angelharveyphd@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;SbppgXkoH7sXV9PE&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Cat fofo Tester&quot;,
+            &quot;email&quot;: &quot;catfofo@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste27&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;To0CJADr8Au93McF&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Cat fofinha Tester&quot;,
+            &quot;email&quot;: &quot;catitsme@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste28&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;UFE6qNftxatM1iD9&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;luciano&quot;,
+            &quot;email&quot;: &quot;luciano@gmail.com&quot;,
+            &quot;password&quot;: &quot;Pol@co02&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;UHoUEsa1rIyLzsUH&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;teste&quot;,
+            &quot;email&quot;: &quot;teste@teste.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;USwwwRzfKRHZEUxw&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Davon_Ryan35&quot;,
+            &quot;email&quot;: &quot;Gunnar_Balistreri@hotmail.com&quot;,
+            &quot;password&quot;: &quot;650717010&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;V54lH6fQMypgC1lZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776166538@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;WhdIVLKpnyPiaYqf&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Abel&quot;,
+            &quot;email&quot;: &quot;abel@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;WjBA0d0j2PSiOKNK&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Darron34&quot;,
+            &quot;email&quot;: &quot;Thalia94@hotmail.com&quot;,
+            &quot;password&quot;: &quot;890442069&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;Ydi5AegFyEvnbmuK&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Teste&quot;,
+            &quot;email&quot;: &quot;teste_1776776197340@qa.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZErK9XiphJOAtWrd&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Henriette63&quot;,
+            &quot;email&quot;: &quot;Douglas_Bradtke9@hotmail.com&quot;,
+            &quot;password&quot;: &quot;060328612&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZP6l5ANuPdfpeoz7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Sammy.Corwin&quot;,
+            &quot;email&quot;: &quot;Maud_Hagenes53@hotmail.com&quot;,
+            &quot;password&quot;: &quot;469490264&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;ZroQgA6B6EcgJLMj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Liza.Cartwright&quot;,
+            &quot;email&quot;: &quot;Charity_Upton97@gmail.com&quot;,
+            &quot;password&quot;: &quot;414459295&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;bw7nOWACMsPJ9fqB&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776125244@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;dXTyKfnnjrbqCXHU&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776128979@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;eq0zm7wefD6GJRd3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Xavier_Leannon33&quot;,
+            &quot;email&quot;: &quot;Roosevelt64@gmail.com&quot;,
+            &quot;password&quot;: &quot;912650403&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;f5zUaBGzCOw5Qfw7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Fulano da Silva&quot;,
+            &quot;email&quot;: &quot;beltrano@qa.com.br&quot;,
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;hPOhyhtPEoOOwdFi&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;pablo&quot;,
+            &quot;email&quot;: &quot;pablo@gmail.com&quot;,
+            &quot;password&quot;: &quot;pablo&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;i0ZSGqvOzULqnc16&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Dorothy Legros&quot;,
+            &quot;email&quot;: &quot;dorothylegros.Labadie77@serverest.dev&quot;,
+            &quot;password&quot;: &quot;vCNn7TJ4PGKG&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;ittQyL9XGiOcYISM&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Paulo&quot;,
+            &quot;email&quot;: &quot;test@gmail.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;kmrouYRTYoyhNW6w&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Camilla.Wintheiser21&quot;,
+            &quot;email&quot;: &quot;Uriel.Trantow25@hotmail.com&quot;,
+            &quot;password&quot;: &quot;102145923&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;lOP1fDZVkhpXJJsQ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776152535@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mK0pmPZYQoX9jSd3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776133338@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mWTH9Yfgukjg9M1A&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Sydni.Toy&quot;,
+            &quot;email&quot;: &quot;Milford.Cremin69@hotmail.com&quot;,
+            &quot;password&quot;: &quot;977265694&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mY8GjvECXcsQAdok&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Mr. Lynn Bechtelar&quot;,
+            &quot;email&quot;: &quot;mr.lynnbechtelar.Powlowski@serverest.dev&quot;,
+            &quot;password&quot;: &quot;PscEqm6uhTCt&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;mm30WIZAc2k7OaGy&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776190461@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;n5HfCKowM0okAZv7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hilda Zemlak&quot;,
+            &quot;email&quot;: &quot;hildazemlak@playwright-lab.com&quot;,
+            &quot;password&quot;: &quot;PehhGm1sZOkn&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;n9XfhhTahGFBWXfB&quot;
+        },
+        {
+            &quot;password&quot;: &quot;teste&quot;,
+            &quot;email&quot;: &quot;qa_fdfebc43-fea4-445b-bbd8-9742aa772001@mail.com&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;nome&quot;: &quot;Usuario API Teste&quot;,
+            &quot;_id&quot;: &quot;nC1TAXa1EakWB1Fi&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Blair_Deckow&quot;,
+            &quot;email&quot;: &quot;Osbaldo3@gmail.com&quot;,
+            &quot;password&quot;: &quot;216102518&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;nX6c3LcfzJZPfFdT&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Teste&quot;,
+            &quot;email&quot;: &quot;teste_1776776163812@qa.com&quot;,
+            &quot;password&quot;: &quot;123456&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;oamiPClB5xGPBRkG&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Allan.Heathcote63&quot;,
+            &quot;email&quot;: &quot;Guillermo42@hotmail.com&quot;,
+            &quot;password&quot;: &quot;905901639&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pDny2hf1TDTJ9op7&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776779151862@qa.com&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;pbDeu4ZLCSm2m5FZ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776146208@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;qP1BHLn7ceNuEWFJ&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776779129@qa.com&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;qSL1jPqOitsWomwv&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hannah Halvorson&quot;,
+            &quot;email&quot;: &quot;hannahhalvorson@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;qhFik1CFwvE6uDwb&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Cathy Quitzon&quot;,
+            &quot;email&quot;: &quot;cathyquitzon@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;rKegzHO5aDSwF1d3&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Emile_Kunde&quot;,
+            &quot;email&quot;: &quot;Brent_Huel@gmail.com&quot;,
+            &quot;password&quot;: &quot;184892109&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;rkKaxNC73WLp8e4p&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Clayton Daniel&quot;,
+            &quot;email&quot;: &quot;claytondaniel@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;rlkUhiz2VHESZkZA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776779159698@qa.com&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;sVGmRJRwUZaom4Nh&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776130488@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;t2MOhZEn5jv14bNP&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Jose pedro&quot;,
+            &quot;email&quot;: &quot;netodias836@gmail.com&quot;,
+            &quot;password&quot;: &quot;123123&quot;,
+            &quot;administrador&quot;: &quot;false&quot;,
+            &quot;_id&quot;: &quot;tWnsZGDCLIB955lj&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Siclano Costa&quot;,
+            &quot;email&quot;: &quot;fulaninho@qa.com.br&quot;,
+            &quot;password&quot;: &quot;testandotestando&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;vsnWhqfNsA6Y3bGV&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Mike_Metz64&quot;,
+            &quot;email&quot;: &quot;Buddy71@yahoo.com&quot;,
+            &quot;password&quot;: &quot;167565853&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;wLUoLvJ11jsOMR66&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Ofelia_Brekke61&quot;,
+            &quot;email&quot;: &quot;Orlo91@hotmail.com&quot;,
+            &quot;password&quot;: &quot;626636201&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;wQ410ZN7vpvuymoA&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Hora do QA&quot;,
+            &quot;email&quot;: &quot;horadoqa_1776776183044@qa.com.br&quot;,
+            &quot;password&quot;: &quot;1q2w3e4r&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;xJ3C1wabQO2NJwZc&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Emanuel Koss&quot;,
+            &quot;email&quot;: &quot;emanuelkoss@test.com&quot;,
+            &quot;password&quot;: &quot;Test;123&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;xPczmrXQbYnZezCI&quot;
+        },
+        {
+            &quot;nome&quot;: &quot;Melany.Barrows&quot;,
+            &quot;email&quot;: &quot;Christopher_Metz80@hotmail.com&quot;,
+            &quot;password&quot;: &quot;805803175&quot;,
+            &quot;administrador&quot;: &quot;true&quot;,
+            &quot;_id&quot;: &quot;yKO27rwVmQvNzG1W&quot;
+        }
+    ]
+}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2:16]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2:16]</span>
+                <span class="scenario-name">Create a new user</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>377</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2:16]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2:16]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def urlConfig = read(&#39;classpath:services/support/config/basicURL.yaml&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.5">11:49:32.914 karate.env system property mas: qa 
+</div>   
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:16]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def realUrl = urlConfig.severest.url</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:16]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url realUrl</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2:16]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def severestData = read(&#39;classpath:services/severest/data/severestData.js&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.17">
+      <div class="step-ref passed">17</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path &#39;/usuarios&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.18">
+      <div class="step-ref passed">18</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request severestData.newUser</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.19">
+      <div class="step-ref passed">19</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>headers {Accept: &#39;application/json&#39;, Content-Type: &#39;application/json&#39;}</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.20">
+      <div class="step-ref passed">20</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method post</span>
+      </div>
+    </div>
+    <div class="time-cell passed">370</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.20">11:49:32.917 request:
+1 &gt; POST https://serverest.dev/usuarios
+1 &gt; Accept: application/json
+1 &gt; Content-Type: application/json
+1 &gt; cache-control: no-cache
+1 &gt; Host: serverest.dev
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.10)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+11:49:33.286 response time in milliseconds: 368
+1 &lt; 411
+1 &lt; Content-Type: text/html; charset=UTF-8
+1 &lt; Referrer-Policy: no-referrer
+1 &lt; Content-Length: 1564
+1 &lt; Date: Tue, 21 Apr 2026 14:49:35 GMT
+1 &lt; X-Google-GFE-Backend-Request-Cost: 56.851023348109543
+1 &lt; X-Google-GFE-Load-Report: utilization_percent: 56.851025 queries_per_second: 24370 errors_per_second: 0
+&lt;!DOCTYPE html&gt;
+&lt;html lang=en&gt;
+  &lt;meta charset=utf-8&gt;
+  &lt;meta name=viewport content=&quot;initial-scale=1, minimum-scale=1, width=device-width&quot;&gt;
+  &lt;title&gt;Error 411 (Length Required)!!1&lt;/title&gt;
+  &lt;style&gt;
+    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* &gt; body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}
+  &lt;/style&gt;
+  &lt;a href=//www.google.com/&gt;&lt;span id=logo aria-label=Google&gt;&lt;/span&gt;&lt;/a&gt;
+  &lt;p&gt;&lt;b&gt;411.&lt;/b&gt; &lt;ins&gt;That’s an error.&lt;/ins&gt;
+  &lt;p&gt;POST requests require a &lt;code&gt;Content-length&lt;/code&gt; header.  &lt;ins&gt;That’s all we know.&lt;/ins&gt;
+
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="0.21">
+      <div class="step-ref failed">21</div>
+      
+      <div class="step-cell failed">
+        <span>Then</span>&nbsp;<span>status 201</span>
+      </div>
+    </div>
+    <div class="time-cell failed">5</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="0.21">11:49:33.292 classpath:services/severest/severest.feature:21
+Then status 201
+status code was: 411, expected: 201, response time in milliseconds: 368, url: https://serverest.dev/usuarios, response: 
+&lt;!DOCTYPE html&gt;
+&lt;html lang=en&gt;
+  &lt;meta charset=utf-8&gt;
+  &lt;meta name=viewport content=&quot;initial-scale=1, minimum-scale=1, width=device-width&quot;&gt;
+  &lt;title&gt;Error 411 (Length Required)!!1&lt;/title&gt;
+  &lt;style&gt;
+    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* &gt; body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}
+  &lt;/style&gt;
+  &lt;a href=//www.google.com/&gt;&lt;span id=logo aria-label=Google&gt;&lt;/span&gt;&lt;/a&gt;
+  &lt;p&gt;&lt;b&gt;411.&lt;/b&gt; &lt;ins&gt;That’s an error.&lt;/ins&gt;
+  &lt;p&gt;POST requests require a &lt;code&gt;Content-length&lt;/code&gt; header.  &lt;ins&gt;That’s all we know.&lt;/ins&gt;
+
+classpath:services/severest/severest.feature:21
+</div>   
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+

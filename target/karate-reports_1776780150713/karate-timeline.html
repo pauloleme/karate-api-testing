@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"services\/pokemon\/pokemon[1:12]","start":1776780120745,"end":1776780120987,"title":"services\/pokemon\/pokemon[1:12] 11:02:00.745-11:02:00.987 get an pikachu","className":"failed"},{"id":2,"group":1,"content":"services\/pokemon\/pokemon[2.1:30]","start":1776780121001,"end":1776780121011,"title":"services\/pokemon\/pokemon[2.1:30] 11:02:01.001-11:02:01.011 Validation Initial Pokemon","className":"failed"},{"id":3,"group":1,"content":"services\/pokemon\/pokemon[2.2:31]","start":1776780121021,"end":1776780121026,"title":"services\/pokemon\/pokemon[2.2:31] 11:02:01.021-11:02:01.026 Validation Initial Pokemon","className":"failed"},{"id":4,"group":1,"content":"services\/pokemon\/pokemon[2.3:32]","start":1776780121036,"end":1776780121040,"title":"services\/pokemon\/pokemon[2.3:32] 11:02:01.036-11:02:01.040 Validation Initial Pokemon","className":"failed"},{"id":5,"group":1,"content":"services\/pokemon\/pokemon[2.4:33]","start":1776780121052,"end":1776780121058,"title":"services\/pokemon\/pokemon[2.4:33] 11:02:01.052-11:02:01.058 Validation Initial Pokemon","className":"failed"},{"id":6,"group":1,"content":"services\/pokemon\/pokemon[2.5:34]","start":1776780121067,"end":1776780121080,"title":"services\/pokemon\/pokemon[2.5:34] 11:02:01.067-11:02:01.080 Validation Initial Pokemon","className":"failed"},{"id":7,"group":1,"content":"services\/pokemon\/pokemon[3.1:46]","start":1776780121088,"end":1776780121096,"title":"services\/pokemon\/pokemon[3.1:46] 11:02:01.088-11:02:01.096 Validation with an error","className":"failed"},{"id":8,"group":1,"content":"services\/pokemon\/pokemon[3.2:47]","start":1776780121106,"end":1776780121110,"title":"services\/pokemon\/pokemon[3.2:47] 11:02:01.106-11:02:01.110 Validation with an error","className":"failed"},{"id":9,"group":1,"content":"services\/pokemon\/pokemon[4.1:68]","start":1776780121118,"end":1776780121124,"title":"services\/pokemon\/pokemon[4.1:68] 11:02:01.118-11:02:01.124 Validate all pokemon fields","className":"failed"},{"id":10,"group":1,"content":"services\/pokemon\/pokemon[4.2:69]","start":1776780121131,"end":1776780121136,"title":"services\/pokemon\/pokemon[4.2:69] 11:02:01.131-11:02:01.136 Validate all pokemon fields","className":"failed"},{"id":11,"group":1,"content":"services\/pokemon\/pokemon[4.3:70]","start":1776780121144,"end":1776780121151,"title":"services\/pokemon\/pokemon[4.3:70] 11:02:01.144-11:02:01.151 Validate all pokemon fields","className":"failed"},{"id":12,"group":1,"content":"services\/pokemon\/pokemon[4.4:71]","start":1776780121160,"end":1776780121165,"title":"services\/pokemon\/pokemon[4.4:71] 11:02:01.160-11:02:01.165 Validate all pokemon fields","className":"failed"},{"id":13,"group":1,"content":"services\/pokemon\/pokemon[4.5:72]","start":1776780121172,"end":1776780121177,"title":"services\/pokemon\/pokemon[4.5:72] 11:02:01.172-11:02:01.177 Validate all pokemon fields","className":"failed"},{"id":14,"group":1,"content":"services\/severest\/severest[1:11]","start":1776780121666,"end":1776780121672,"title":"services\/severest\/severest[1:11] 11:02:01.666-11:02:01.672 Get all users","className":"failed"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

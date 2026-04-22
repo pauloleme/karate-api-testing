@@ -1,0 +1,10 @@
+qa:
+
+  env: 'qa'
+  realUrl: 'https://pokeapi.co/api/v2'
+
+
+uat:
+  env: 'uat'
+  url: ''
+
